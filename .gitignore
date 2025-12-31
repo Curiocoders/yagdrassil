@@ -1,0 +1,11 @@
+# IDE Files
+.idea
+.code
+.DS_Store
+
+# Files
+test.py
+.ipynb
+.config
+.zip
+.tar
