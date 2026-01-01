@@ -8,7 +8,6 @@ from flask import Flask, request, jsonify, render_template, redirect, flash, url
 
 # Flask app initialisation
 website = Flask('Assistify Website', template_folder='templates', static_folder='assets')
-website.secret_key = os.getenv("FLASK_SECRET_KEY")
 
 # Email reply template
 email_subject = 'Clara initialized. You’re in the queue.'
